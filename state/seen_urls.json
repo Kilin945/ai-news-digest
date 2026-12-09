@@ -1,14 +1,4 @@
 {
-"https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier": "2026-12-01",
-"https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": "2026-12-01",
-"https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": "2026-12-01",
-"https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit": "2026-12-01",
-"https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": "2026-12-01",
-"https://www.ithome.com.tw/news/180911": "2026-12-01",
-"https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": "2026-12-01",
-"https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": "2026-12-01",
-"https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science": "2026-12-01",
-"https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos": "2026-12-01",
 "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": "2026-12-02",
 "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust": "2026-12-02",
 "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details": "2026-12-02",
@@ -79,5 +69,15 @@
 "https://www.ithome.com.tw/news/181084": "2026-12-08",
 "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": "2026-12-08",
 "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service": "2026-12-08",
-"https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation": "2026-12-08"
+"https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation": "2026-12-08",
+"https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": "2026-12-09",
+"https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption": "2026-12-09",
+"https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers": "2026-12-09",
+"https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": "2026-12-09",
+"https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": "2026-12-09",
+"https://www.ithome.com.tw/news/181146": "2026-12-09",
+"https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": "2026-12-09",
+"https://www.ithome.com.tw/news/181104": "2026-12-09",
+"https://www.ithome.com.tw/news/181098": "2026-12-09",
+"https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world": "2026-12-09"
 }
